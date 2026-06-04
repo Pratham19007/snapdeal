@@ -1,0 +1,8 @@
+data/snapdeal_marketplace.db
+output/
+__pycache__/
+*.pyc
+.DS_Store
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
